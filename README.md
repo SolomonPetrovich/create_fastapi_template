@@ -26,11 +26,6 @@ A cross-platform Python script that generates production-ready FastAPI project s
 
 ### 1. Download the script
 
-```bash
-wget https://your-url/fastapi_generator.py
-# or
-curl -O https://your-url/fastapi_generator.py
-```
 
 ### 2. Make it executable (Linux/macOS)
 
